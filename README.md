@@ -8,8 +8,8 @@ Entry for the make.fun bounty "One Line Only: The Late-for-Work Excuse Contest" 
 
 ## Entry
 
-"Sorry I'm late — my GPS took me to a job interview I never applied for, and the offer was better."
+"Sorry I'm late — I witnessed a robbery, and the police moved me to a safe house with faster Wi-Fi."
 
 ## How it works
 
-`main.py` writes the excuse to `/output/entry.txt` (UTF-8, 97 characters, no trailing newline).
+`main.py` writes the excuse to `/output/entry.txt` (UTF-8, 98 characters, no trailing newline).
